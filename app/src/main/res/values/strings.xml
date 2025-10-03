@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">IoT App</string>
+    <string name="accessibility_service_description"><![CDATA[<string name=\"accessibility_service_description\">\n    Detects triple volume button presses to control your IoT relay (turn lights on/off) even when the app is in the background or closed.\n</string>\n]]></string>
+</resources>
